@@ -29,7 +29,3 @@ The `Housing.csv` dataset includes key factors that influence residential proper
 2. Navigate to the project folder and open `HOUSING_PRICE_PREDICTION.ipynb` using Jupyter Notebook, VS Code, or upload it to Google Colab.
 3. Ensure `Housing.csv` is in the same directory as the notebook, then run all cells sequentially.
 
-## 📈 Results
-
-* **Algorithm Used:** *(Tulis algoritma terbaik Anda di sini, misalnya: Linear Regression / Random Forest)*
-* **Evaluation Metric:** *(Tulis skor akurasi / R² Score / RMSE Anda di sini)*
